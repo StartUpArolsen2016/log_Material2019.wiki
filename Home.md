@@ -2,4 +2,4 @@
 [LINK](http://www.google.de){:target="_blank"}
 
 
-{{< myshortcode >}}<p>Hello <strong>World!</strong></p>{{< /myshortcode >}}
+{{< >}}<p>Hello <strong>World!</strong></p>{{< >}}
