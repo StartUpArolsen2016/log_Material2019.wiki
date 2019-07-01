@@ -1,5 +1,5 @@
 „Sich selbst ein freundlicher und verständnisvoller Coach sein …“
-[LINK](http://www.google.de){:target="_blank"}
+[LINK](){:target="_blank"}
 
 
-{{}}<p>Hello <strong>World!</strong></p>{{}}
+{{}}<p>Hello <a href="http://www.google.de" target="_blank">World!</a></p>{{}}
