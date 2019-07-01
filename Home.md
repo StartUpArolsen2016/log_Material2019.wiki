@@ -1,5 +1,3 @@
-„Sich selbst ein freundlicher und verständnisvoller Coach sein …“
-[LINK](){:target="_blank"}
+* ### „Sich selbst ein freundlicher und verständnisvoller Coach sein …“
+     * <https://zeitzuleben.de/selbstlernkurse/der-zeit-zu-leben-coach/?adcode=eg-ad-9-1-1>
 
-
-{{}}<ul><li>Hello <a href="http://www.google.de" target="_blank">World!</a></li></ul>{{}}
