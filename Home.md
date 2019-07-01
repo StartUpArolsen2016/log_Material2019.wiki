@@ -2,4 +2,4 @@
 [LINK](){:target="_blank"}
 
 
-{{}}<p>Hello <a href="javascript:window.open('http://www.google.de','_blank');" target="_blank">World!</a></p>{{}}
+{{}}<p style="font-size:14pt;font-weight:bold;">Hello <a href="http://www.google.de" target="_blank">World!</a></p>{{}}
